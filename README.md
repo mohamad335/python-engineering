@@ -1,0 +1,1 @@
+i create an class book to see how the len() function work so i add on the class the pages and title and return len as number of pages 
